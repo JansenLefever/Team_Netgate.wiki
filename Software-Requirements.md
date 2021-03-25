@@ -1,0 +1,1 @@
+Software requirements of your proposal, including all required licensing. Clearly indicate all software versions and editions to be used in your solution.
