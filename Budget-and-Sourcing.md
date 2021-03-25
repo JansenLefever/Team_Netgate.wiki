@@ -1,0 +1,2 @@
+All associated costs including sourcing information, including who will you purchase all this from, at what price, and what terms.
+- Include a projection of monthly overhead based on anticipated usage for given rates
