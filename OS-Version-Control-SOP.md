@@ -51,5 +51,4 @@ How will OS version control be handled?
 
 ## Revision History:
 
-- 2/12/2021 -- "SOP_Template.md" created by Ethan Denny
-- 3/25/2021 -- This document revised to cover a broader scope for documentation in ops301d2.
+- 3/25/2021 -- This document created by Ethan Denny
