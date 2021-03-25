@@ -1,7 +1,7 @@
-Software requirements of your proposal, including all required licensing. Clearly indicate all software versions and editions to be used in your solution.
-
 ## Purpose:
 
+Software requirements of your proposal, including all required licensing. Clearly indicate all software versions and editions to be used in your solution.
+ 
 [The purpose or rational for this document. If there are policies or standards which this procedure exists to meet, reference them here.]
 
 ## Scope:
