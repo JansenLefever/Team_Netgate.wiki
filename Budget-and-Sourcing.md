@@ -1,9 +1,6 @@
-## Purpose:
+## Overview:
 
-All associated costs including sourcing information, including who will you purchase all this from, at what price, and what terms.
-- Include a projection of monthly overhead based on anticipated usage for given rates
-
-[The purpose or rational for this document. If there are policies or standards which this procedure exists to meet, reference them here.]
+All associated costs including sourcing information, who will you purchase all this from, at what price, and what terms.
 
 ## Scope:
 
