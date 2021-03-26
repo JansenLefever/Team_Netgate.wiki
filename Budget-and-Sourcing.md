@@ -4,7 +4,7 @@ All associated costs including sourcing information, who will you purchase all t
 
 ## Scope:
 
-This being the budget and estimated cost for company infrastructure it would effect the entire company.
+This being the budget and estimated cost for company infrastructure it would effect the entire company. Some of these are one-time costs associated with bringing the organizations infrastructure up to GlobeX standards, but other items are ongoing costs that will need to be factored into the IT department's ongoing budget, as will maintenance and eventual replacement costs.
 
 ## Projected Costs:
 
@@ -30,3 +30,4 @@ Using only hardware and no cloud software a solid setup for a small business wou
 
 - 3/25/2021 -- Document created by Ethan Denny
 - 3/25/2021 -- Documented populated by Cody Wishart
+- 3/26/2021 -- Scope section expanded by Ethan Denny
