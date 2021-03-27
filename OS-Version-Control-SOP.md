@@ -1,54 +1,57 @@
 ## Purpose:
 
+This document lays out how OS control will be handled.
+
+It covers how updates will be centrally managed and disseminated from the Windows Server, and our ring deployment policy for what groups of users should get updates on what timeline.
+
 How will OS version control be handled?
 - Describe in detail how OS version control will be handled centrally from a server-based solution.
-- Hint: Read [Windows Server Update Services](https://docs.microsoft.com/en-us/windows-server/administration/windows-server-update-services/get-started/windows-server-update-services-wsus)
-
-[The purpose or rational for this document. If there are policies or standards which this procedure exists to meet, reference them here.]
 
 ## Scope:
 
-[What areas of the organization will be affected.]
+All users will be affected insofar as all systems will receive updates, but most users should not be concerned or even mostly notice updates.
+
+IT staff are of course responsible for using and implementing these policies.
+
+Technical users who have volunteered to be part of the 1st or 2nd Deployment Ring will receive updates sooner and be more likely to encounter bugs or system conflicts, and so will be more effected by this policy.
 
 ## Responsibilities:
 
-[Who is responsible for implementing, following, reviewing, maintaining, and updating this policy.]
+The IT department is responsible for implementing, following, reviewing, maintaining, and updating this policy.
+The IT department is also responsible for making exceptions to this policy, should they be deemed necessary.
+Administrators pushing updates are responsible for alerting users in the 1st and 2nd Deployment Rings in advance of updates, as these users are at increased risk of finding their workflows disrupted.
 
 ## Prerequisites:
 
-[The information, resources, permissions, etc. required to execute this procedure (if any).]
+A user will need the appropriate administrative privileges to execute or change OS update policies.
 
 ## Procedure:
 
-[If there is a procedure to be performed, describe it here. If this is not a reguarl SOP there may be no procedure to perform.]
+Administrators will the WSUS role on the Domain Controller to centrally administer updates to all computers on the network.
 
-[The outline of the activities or sequence of steps for performing the procedure. This should not be overly detailed -- let it capture the shape of the activity to be performed, regardless of how the details of its implementation might change.]
+Updates will be rolled out according to 3 Deployment Rings:
+- 1st Deployment Ring: technically adept staff willing to receive the first wave up updates and serve as canaries for issues.
+- 2nd Deployment Ring: technically competent staff who volunteer to receive the second wave of updates, once updates have passed through the 1st ring. If major issues don't appear in the 1st ring then users in the 2nd ring will likely receive an update within a few days to a week.
+- 3rd Deployment Ring: the general user base, who will receive updates a week after the 2nd ring, assuming no major problems appear.
 
-[Below is an example of the procedure for writing the procedure for an SOP:]
+Participation in the 1st and 2nd ring is voluntary, but IT staff are strongly encouraged to participate in the 1st ring and should have a reason why they do not. Other technical users, such as those in Security, are encouraged to join the 2nd ring.
 
-- Begin with a **flow chart map** of the parts of the procedure being defined. This will become your outline
-- **Bundle closely related tasks** together for concision, especially if they always occur together/in sequence without much deviation
-- **Work to have 5-7 tasks** -- too few and it's not worth reading; too many and it's too hard to read. _This is about parsing_.
-- Now **revise the flowchart** to match the way you have bundled steps and number each steps
-- **Write a concise, focused description for each step**
-- Add a **brief opening overview paragraph** to describe the topic , inputs, outputs, expected results, and involved roles
+Deployment Rings are organized into Groups within AD.
 
 ## References:
 
-[Soruces this document pulls from or refernces, or simply extended reading/documentation on this subject.]
+- https://docs.microsoft.com/en-us/azure/devops/migrate/phase-rollout-with-rings?view=azure-devops
 
-- https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx
-
-- https://templatelab.com/sop-templates/
+- https://docs.microsoft.com/en-us/windows-server/administration/windows-server-update-services/get-started/windows-server-update-services-wsus
 
 ## Definitions:
 
 [What words are used throughout this document and procedure which have specific meanings that must be respected.]
 
-- __Policy__ -- "why?"; broad, overarching guidance
-- __SOP__ -- "what, when, why"; could be multiple SOPs to support a specific policy
-- __Work Instructions__ -- "how"; in-depth, step-by-step directions for a particular task
+- __WSUS__ -- Windows Server Update Services, a Windows Server role used to manage and distribute updates through a management console.
+- __Deployment Rings__ -- A model for deploying system updates in staged tiers of users so as to minimize disruption from inevitable bugs or conflicts. The model places highly technical "canaries" in the center to test new features, followed by technically competent "early adopters" to refine features and find bugs, and finally the regular user base in the outermost ring, who will only receive updates that have successfully passed through the two preceding rings. 
 
 ## Revision History:
 
 - 3/25/2021 -- This document created by Ethan Denny
+- 3/26/2021 -- Document populated by Ethan Denny
