@@ -22,7 +22,7 @@ Software Specifications:
 
 ## Scaling Considerations:
 
-As the 
+As the your network grows you will need plan to ahead and have a understanding of you clients needs. This will determine what you will need to implement in your builds. If you need to create a new network for an office floor or separate branch of your company, setting up a new router along with a group in your AD DC helps create an easily monitored and controlled group. Sales and finance should be separated to that captive portals and GPOs can be established to help keep information safe. Hardware spec come down to what the client indents to use their system for. Someone in sales wouldn't need as much RAM as a video editor. If the system needs to be handling heavy systems, it'll need more cores. Do research into what your clients will be doing and what they need to do their job.    
 
 ## Revision History:
 
