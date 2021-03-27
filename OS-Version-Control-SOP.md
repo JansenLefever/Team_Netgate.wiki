@@ -4,9 +4,6 @@ This document lays out how OS control will be handled.
 
 It covers how updates will be centrally managed and disseminated from the Windows Server, and our ring deployment policy for what groups of users should get updates on what timeline.
 
-How will OS version control be handled?
-- Describe in detail how OS version control will be handled centrally from a server-based solution.
-
 ## Scope:
 
 All users will be affected insofar as all systems will receive updates, but most users should not be concerned or even mostly notice updates.
@@ -18,7 +15,9 @@ Technical users who have volunteered to be part of the 1st or 2nd Deployment Rin
 ## Responsibilities:
 
 The IT department is responsible for implementing, following, reviewing, maintaining, and updating this policy.
+
 The IT department is also responsible for making exceptions to this policy, should they be deemed necessary.
+
 Administrators pushing updates are responsible for alerting users in the 1st and 2nd Deployment Rings in advance of updates, as these users are at increased risk of finding their workflows disrupted.
 
 ## Prerequisites:
