@@ -1,20 +1,5 @@
-Welcome to the Team_Netgate wiki!
+Welcome to the Team_Netgate project wiki!
 
-Network design
-* network topology
-* All components list 
-* explanation of all moving parts  
+This wiki contains the documentation written for this project.
 
-Network Administration
-* DHCP Range
-* Subnet Mask
-* IP addresses of all devices
-
-How will your network operate.
-* Describe in detail how OS version control will be handle centrally
-
-Hardware requirements 
-
-Software requirements, including versions and editions. 
-
-How much everything will cost.    
+See the link bar to the side for all documents.
