@@ -1,6 +1,6 @@
 ## Purpose:
 
-This document describes critical information 
+This purpose of this document is to provide critical information about the design and purpose of our network. It is written as if to familiarize a new staff member
 
 How the core network services will be administered
 
