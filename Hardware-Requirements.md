@@ -38,8 +38,6 @@ Administrator privileges will be needed to update and mantain theses systems. Pr
 
 [What words are used throughout this document and procedure which have specific meanings that must be respected.]
 
-- __Policy__ -- "why?"; broad, overarching guidance
-- __SOP__ -- "what, when, why"; could be multiple SOPs to support a specific policy
 - __Work Instructions__ -- "how"; in-depth, step-by-step directions for a particular task
 - __GB__ -- Gigabites
 
