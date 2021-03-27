@@ -1,36 +1,28 @@
 ## Purpose:
+Giving an idea of the specs needed to make our proposal work and perceptive on how to scale if needed.
 
 Physical hardware requirements of your proposal
-- List all specs (similar to scenario hardware specs list above) of your machines
-
-[The purpose or rational for this document. If there are policies or standards which this procedure exists to meet, reference them here.]
+- One Virtual Machine server, 16 GBs of RAM, 4 cores, 480 GB SSD on an Ubuntu distro.
+- One Windows 2019 server, 6 GBs of RAM, 4 cores, 50 GBs VDI on virtual box.
+- One Windows 10 endpoint, 4 GBs of RAM, 4 cores, 50 GBs VDI on virtual box.
+- Two PFSense router, 1 GB of RAM, 1 core, 12 GBs VDI on virtual box.
 
 ## Scope:
-
-[What areas of the organization will be affected.]
+This will effect the users, Sys Admin and IT support team.
 
 ## Responsibilities:
-
-[Who is responsible for implementing, following, reviewing, maintaining, and updating this policy.]
+IT support will be the main force behind mantatining these systems and Sys admins will be responsible for proposing hardware updates if needed
 
 ## Prerequisites:
-
-[The information, resources, permissions, etc. required to execute this procedure (if any).]
+Administrator privileges will be needed to update and mantain theses systems. Premission to upgrade systems will be needed to add hardware.  
 
 ## Procedure:
 
-[If there is a procedure to be performed, describe it here. If this is not a reguarl SOP there may be no procedure to perform.]
-
-[The outline of the activities or sequence of steps for performing the procedure. This should not be overly detailed -- let it capture the shape of the activity to be performed, regardless of how the details of its implementation might change.]
-
-[Below is an example of the procedure for writing the procedure for an SOP:]
-
-- Begin with a **flow chart map** of the parts of the procedure being defined. This will become your outline
-- **Bundle closely related tasks** together for concision, especially if they always occur together/in sequence without much deviation
-- **Work to have 5-7 tasks** -- too few and it's not worth reading; too many and it's too hard to read. _This is about parsing_.
-- Now **revise the flowchart** to match the way you have bundled steps and number each steps
-- **Write a concise, focused description for each step**
-- Add a **brief opening overview paragraph** to describe the topic , inputs, outputs, expected results, and involved roles
+- To double check your system specs, either go to Setting > System > About to see what they are or go to the command prompt and run 'systeminfo' to see what your specs are.
+- See if your systems are running smoothly.
+- If you need to upgrade, diagnose what components need to improved.
+- Research the componets you wish to upgrade.
+- Get premmission from the sys Admin to take apart and rebuild computers.
 
 ## References:
 
@@ -40,6 +32,8 @@ Physical hardware requirements of your proposal
 
 - https://templatelab.com/sop-templates/
 
+- https://www.microsoft.com/en-us/windows/windows-10-specifications
+
 ## Definitions:
 
 [What words are used throughout this document and procedure which have specific meanings that must be respected.]
@@ -47,7 +41,9 @@ Physical hardware requirements of your proposal
 - __Policy__ -- "why?"; broad, overarching guidance
 - __SOP__ -- "what, when, why"; could be multiple SOPs to support a specific policy
 - __Work Instructions__ -- "how"; in-depth, step-by-step directions for a particular task
+- __GB__ -- Gigabites
 
 ## Revision History:
 
 - 3/25/2021 -- This document created by Ethan Denny
+- 3/26/2021 -- This document edit by Jansen Lefever
